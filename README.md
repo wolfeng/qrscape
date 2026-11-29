@@ -4,6 +4,10 @@ Turn any QR code into an interactive 3D city.
 
 将二维码转化为可旋转、缩放的三维建筑社区。支持随时间变化的灯光、可拨动的灯牌，以及俯视二维码视图。
 
+## 在线演示
+
+[体验在线演示](https://shoremagic.design)
+
 ## 环境与启动
 
 需要 Node.js 22.13 或更新版本，以及 pnpm。
