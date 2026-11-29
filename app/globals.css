@@ -1,0 +1,246 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+:root {
+  --background: oklch(0.955 0.014 92);
+  --foreground: oklch(0.265 0.026 148);
+  --card: oklch(0.98 0.01 88);
+  --card-foreground: oklch(0.265 0.026 148);
+  --popover: oklch(0.985 0.009 88);
+  --popover-foreground: oklch(0.265 0.026 148);
+  --primary: oklch(0.405 0.057 151);
+  --primary-foreground: oklch(0.97 0.011 88);
+  --secondary: oklch(0.9 0.025 132);
+  --secondary-foreground: oklch(0.32 0.045 149);
+  --muted: oklch(0.91 0.014 92);
+  --muted-foreground: oklch(0.51 0.02 142);
+  --accent: oklch(0.88 0.037 132);
+  --accent-foreground: oklch(0.31 0.043 149);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.82 0.018 120);
+  --input: oklch(0.82 0.018 120);
+  --ring: oklch(0.54 0.052 151);
+  --chart-1: oklch(0.59 0.075 151);
+  --chart-2: oklch(0.64 0.047 206);
+  --chart-3: oklch(0.68 0.054 74);
+  --chart-4: oklch(0.51 0.044 141);
+  --chart-5: oklch(0.42 0.03 150);
+  --radius: 0.8rem;
+  --sidebar: oklch(0.965 0.012 92);
+  --sidebar-foreground: oklch(0.265 0.026 148);
+  --sidebar-primary: oklch(0.405 0.057 151);
+  --sidebar-primary-foreground: oklch(0.97 0.011 88);
+  --sidebar-accent: oklch(0.9 0.025 132);
+  --sidebar-accent-foreground: oklch(0.32 0.045 149);
+  --sidebar-border: oklch(0.82 0.018 120);
+  --sidebar-ring: oklch(0.54 0.052 151);
+}
+
+.dark {
+  --background: oklch(0.205 0.023 149);
+  --foreground: oklch(0.93 0.018 96);
+  --card: oklch(0.25 0.026 149);
+  --card-foreground: oklch(0.93 0.018 96);
+  --popover: oklch(0.25 0.026 149);
+  --popover-foreground: oklch(0.93 0.018 96);
+  --primary: oklch(0.75 0.048 132);
+  --primary-foreground: oklch(0.23 0.026 149);
+  --secondary: oklch(0.31 0.033 149);
+  --secondary-foreground: oklch(0.92 0.018 96);
+  --muted: oklch(0.3 0.025 149);
+  --muted-foreground: oklch(0.72 0.024 112);
+  --accent: oklch(0.34 0.04 143);
+  --accent-foreground: oklch(0.94 0.016 95);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.65 0.052 139);
+  --chart-1: oklch(0.72 0.068 139);
+  --chart-2: oklch(0.69 0.045 208);
+  --chart-3: oklch(0.74 0.052 76);
+  --chart-4: oklch(0.6 0.047 145);
+  --chart-5: oklch(0.5 0.033 150);
+  --sidebar: oklch(0.24 0.026 149);
+  --sidebar-foreground: oklch(0.93 0.018 96);
+  --sidebar-primary: oklch(0.75 0.048 132);
+  --sidebar-primary-foreground: oklch(0.23 0.026 149);
+  --sidebar-accent: oklch(0.31 0.033 149);
+  --sidebar-accent-foreground: oklch(0.92 0.018 96);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+.city-loader {
+  display: flex;
+  height: 3.5rem;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.city-loader span {
+  width: 0.6rem;
+  border-radius: 0.12rem 0.12rem 0 0;
+  background: linear-gradient(180deg, #728378 0%, #31483a 100%);
+  box-shadow: 0 0.35rem 1rem rgb(39 59 48 / 18%);
+  transform-origin: bottom;
+  animation: city-rise 1.25s ease-in-out infinite;
+}
+
+.city-loader span:nth-child(1) {
+  height: 1.55rem;
+  animation-delay: -0.8s;
+}
+
+.city-loader span:nth-child(2) {
+  height: 2.55rem;
+  animation-delay: -0.6s;
+}
+
+.city-loader span:nth-child(3) {
+  height: 3.5rem;
+  animation-delay: -0.4s;
+}
+
+.city-loader span:nth-child(4) {
+  height: 2.2rem;
+  animation-delay: -0.2s;
+}
+
+.city-loader span:nth-child(5) {
+  height: 1.25rem;
+}
+
+@keyframes city-rise {
+  0%,
+  100% {
+    opacity: 0.32;
+    transform: scaleY(0.38);
+  }
+
+  48% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+.capture-flash {
+  animation: capture-flash 420ms ease-out both;
+}
+
+.photo-preview {
+  animation: photo-reveal 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes capture-flash {
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  18% {
+    opacity: 0.92;
+  }
+
+  46% {
+    opacity: 0.38;
+  }
+}
+
+@keyframes photo-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem) scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .city-loader span {
+    animation: none;
+    opacity: 0.8;
+    transform: none;
+  }
+
+  .capture-flash,
+  .photo-preview {
+    animation: none;
+  }
+}
+
+::selection {
+  background: color-mix(in oklch, var(--primary) 28%, transparent);
+}
