@@ -1564,7 +1564,7 @@ function HangingResultTitle({ timeMinutes }: { timeMinutes: number }) {
         </svg>
         <div
           ref={signRef}
-          className={`pointer-events-auto origin-top touch-none select-none whitespace-normal break-words rounded-full border border-white/28 bg-white/28 px-5 py-2.5 text-center text-xl font-semibold tracking-[0.06em] shadow-[0_8px_28px_rgba(8,18,22,0.16)] outline-none backdrop-blur-2xl backdrop-saturate-150 transition-colors duration-700 sm:text-2xl ${
+          className={`hanging-result-sign pointer-events-auto origin-top touch-none select-none rounded-full border border-white/28 bg-white/28 px-5 py-2.5 text-center font-semibold tracking-[0.06em] shadow-[0_8px_28px_rgba(8,18,22,0.16)] outline-none backdrop-blur-2xl backdrop-saturate-150 transition-colors duration-700 ${
             dragging ? 'cursor-grabbing' : 'cursor-grab'
           }`}
           tabIndex={0}
@@ -1575,6 +1575,8 @@ function HangingResultTitle({ timeMinutes }: { timeMinutes: number }) {
           onPointerUp={releasePointer}
           onPointerCancel={releasePointer}
           style={{
+            WebkitTextSizeAdjust: '100%',
+            textSizeAdjust: '100%',
             color: titleColor,
             textShadow:
               windowLight > 0.08
@@ -1582,8 +1584,8 @@ function HangingResultTitle({ timeMinutes }: { timeMinutes: number }) {
                 : 'none',
           }}
         >
-          {siteConfig.sign.chinese}{' '}
-          <span className="inline-block uppercase tracking-[0.16em]">
+          <span>{siteConfig.sign.chinese}</span>
+          <span className="uppercase tracking-[0.16em]">
             {siteConfig.sign.english}
           </span>
         </div>
